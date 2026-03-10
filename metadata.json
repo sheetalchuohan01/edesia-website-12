@@ -1,0 +1,5 @@
+{
+  "name": "Edesia - Global Buffet Dining",
+  "description": "Premium multi-cuisine buffet restaurant at Crowne Plaza New Delhi Okhla. Experience the Goddess of Food.",
+  "requestFramePermissions": ["geolocation"]
+}
